@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo-Mobile-App</title>
+    <!-- tailwind cdn -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#F4F5F7]  h-[100vh] flex flex-col justify-center items-center">
+  
+    <div class=" w-[300px] h-[130px] bg-[url('/assets/bg.png')] bg-cover flex justify-center items-center">
+        <img src="./assets/Group.png" alt="brand-logo">
+       </div>
+
+   
+    <form action="" class="bg-white px-10 py-7 rounded-xl">
+       
+        <div>
+            <label for="mobile-number" class="font-bold">Mobile Number</label>
+            <br>
+            <input type="text" name="" id="mobile-number" placeholder="Enter Your Number" class="bg-[#F4F5F7] text-[#080808] mt-3 border pl-4 pr-14 py-2 rounded-3xl">
+        </div>
+
+        <div class=" mt-5">
+            <label for="password" class="font-bold">4 Digit Pin</label>
+            <br>
+            <input type="password" name="" id="password" placeholder="Enter 4 Digit Pin" class="bg-[#F4F5F7] text-[#080808] mt-3 border pl-4 pr-14 py-2 rounded-3xl">
+        </div>
+
+        <button  id="login-button" class=" w-full border mt-5  py-2 rounded-3xl bg-[#0874F2] text-white ">Log In</button>
+    </form>
+
+
+    <!-- script files  -->
+     <script src="./script.js"></script>
+</body>
+</html>

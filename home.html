@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Home Page</title>
+    <!-- font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- google font link -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- daisy ui and tailwind cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="font-['Outfit', sans-serif] max-w-lg mx-auto bg-[#F4F5F7]">
+    <header class="bg-white rounded-b-5xl">
+        <nav class="flex justify-between items-center" >
+            <div class="flex items-center p-6">
+                <img src="./assets/Group.png" alt="brand-logo  " width="50px" height="48px">
+                <div>
+                    <h3 class="font-bold text-lg text-[#080808]/90">$<span id="available-balance">45000</span></h3>
+                    <h4 class=" text-[#080808]/50">Available Balance</h4>
+                </div>
+            </div>
+            <div class="p-6">
+                <button class="btn btn-outline border-[#080808]/50 text-[#080808]/50 "> <i class="fa-solid fa-arrow-right-from-bracket rotate-180"></i>Log Out</button>
+            </div>
+        </nav>
+        <div class="mt-8 mb-6">
+            <h1 class="font-bold text-2xl text-[#080808]">🔥 Welcome to Payooo!</h1>
+            <h3 class=" text-[#080808]/50 mt-3">Enjoy easy and convenient financial services with us. Cashout charge is low and </h3>
+        </div>
+        <div class="grid grid-cols-3 gap-3 text-[#080808]/70 p-6">
+            <div class="border-[#080808]/50 border-2 rounded-xl flex flex-col justify-center items-center px-[10px] py-5" id="add-money-block">
+                <img src="./assets/wallet1.png" alt="add money" width="24px" height="24px">
+                <h3 class="mt-2">Add Money</h3>
+            </div>
+            <div class="border-[#080808]/50 border-2 rounded-xl flex flex-col justify-center items-center px-[10px] py-5" id="cashout-block">
+                <img src="./assets/send1.png" alt="add money" width="24px" height="24px">
+                <h3 class="mt-2">Cashout</h3>
+            </div>
+            <div class="border-[#080808]/50 border-2 rounded-xl flex flex-col justify-center items-center px-[10px] py-5" id="transfar-block">
+                <img src="./assets/money1.png" alt="add money" width="24px" height="24px">
+                <h3 class="mt-2">Transfer Money</h3>
+            </div>
+            <div class="border-[#080808]/50 border-2 rounded-xl flex flex-col justify-center items-center px-[10px] py-5" id="bonus-block">
+                <img src="./assets/bonus1.png" alt="add money" width="24px" height="24px">
+                <h3 class="mt-2">Get Bonus</h3>
+            </div>
+            <div class="border-[#080808]/50 border-2 rounded-xl flex flex-col justify-center items-center px-[10px] py-5" id="pay-bill-block">
+                <img src="./assets/purse1.png" alt="add money" width="24px" height="24px">
+                <h3 class="mt-2">Pay Bill</h3>
+            </div>
+            <div class="border-[#080808]/50 border-2 rounded-xl flex flex-col justify-center items-center px-[10px] py-5" id="transactions-block">
+                <img src="./assets/transaction1.png" alt="add money" width="24px" height="24px">
+                <h3 class="mt-2">Transactions</h3>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main >
+        <section class="section mt-6 block" id="add-money-section">
+            <h3 class="font-bold mx-6 my-2">Add Money</h3>
+            <form action="" class="bg-white m-6 mt-1 p-1 rounded-3xl">
+                <div class="mt-4 mx-4">
+                    <label for="bank" class="font-semibold text-base text-[#080808]/70 mb-3">Select A Bank</label>
+                    <select class="select rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full" id="bank" >
+                            <option>Select A Bank</option>
+                            <option>AB Bank</option>
+                            <option>IFIC</option>
+                            <option>Sonali Bank</option>
+</select>
+                </div>
+
+
+                <div class="mt-4 mx-4">
+                    <label for="account-number" class="font-semibold text-base text-[#080808]/70 mb-3">Bank Account Number</label>
+                    <input type="text" placeholder="Enter 11 Digit Account Number" class="input rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full" id="account-number" />
+                </div>
+              
+                <div class="mt-4 mx-4">
+                    <label for="add-amount" class="font-semibold text-base text-[#080808]/70 mb-3">Amount to Add</label>
+                    <input type="text" placeholder="Add Amount to Withdraw" class="input rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full" id="add-amount" />
+                </div>
+
+                 <div class="mt-4 mx-4">
+                    <label for="account-number" class="font-semibold text-base text-[#080808]/70 mb-3">Pin Number</label>
+                    <input type="text" placeholder="Enter 4 Digit pin Number" class="input rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full" id="add-pin" />
+                </div>
+        
+                     <div class="mt-5 mx-4">
+                        <button id="add-money-btn" class="btn font-bold text-base text-white bg-[#0874F2]  py-6 w-full rounded-3xl" >Add Money</button>
+                     </div>
+        
+                  
+                <!-- <button id="add-money-btn" class="btn text-white bg-[#0874F2] w-full rounded-3xl m-4">Add Money</button> -->
+           
+            </form>
+        </section>
+
+        <!-- cash out -->
+        <section class= "section mt-6 hidden" id="cashout-section">
+            <h3 class="font-bold mx-6 my-2">Cash Out</h3>
+            <form action="" class="bg-white m-6 mt-1 p-1 rounded-3xl">
+     
+                 <div class="mt-4 mx-4">
+                    <label for="account-number" class="font-semibold text-base text-[#080808]/70 mb-3">Bank Account Number</label>
+                    <input type="text" placeholder="Enter 11 Digit Account Number" class="input rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full"/>
+                </div>
+              
+                <div class="mt-4 mx-4">
+                    <label for="amount" class="font-semibold text-base text-[#080808]/70 mb-3">amount</label>
+                    <input type="text" placeholder="Enter Amount to Withdraw" class="input rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full" id="amount" />
+                </div>
+
+                 <div class="mt-4 mx-4">
+                    <label for="account-number" class="font-semibold text-base text-[#080808]/70 mb-3">Pin Number</label>
+                    <input type="text" placeholder="Enter 4 Digit pin Number" class="input rounded-3xl bg-[#F4F5F7] font-light text-base  text-[#080808]/70 w-full"> 
+                </div>
+        
+                     <div class="mt-5 mx-4">
+                        <button id="withdraw-money-btn" class="btn font-bold text-base text-white bg-[#0874F2]  py-6 w-full rounded-3xl" >Withdraw Money</button>
+                     </div>
+                   
+            </form>
+        </section>
+
+    </main>
+
+    <script src="./home.js"></script>
+</body>
+
+</html>
