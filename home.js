@@ -24,6 +24,7 @@ function setInnerText(value){
 
 function toggleForm(id){
     const sections = document.getElementsByClassName('section');
+    console.log(sections)
     for (const section of sections) {
         section.classList.replace('block', 'hidden');
     }
@@ -58,6 +59,10 @@ document.getElementById('add-money-btn').addEventListener('click', function (eve
         alert('Invalid pin');
         return;
     }
+    if(addAmount<=0){
+        alert('must be greater than zero');
+        return;
+    }
     let availableBalance = getInnerText('available-balance');
     availableBalance = availableBalance + addAmount;
     setInnerText(availableBalance);
@@ -84,6 +89,11 @@ document.getElementById('add-money-btn').addEventListener('click', function (eve
     event.preventDefault();
     const amount = getValueNumber('amount');
     let availableBalance = getInnerText('available-balance');
+    if(amount<=0 || amount > availableBalance){
+        alert('invalid amount');
+        return;
+    }
+
     availableBalance = availableBalance - amount;
     setInnerText(availableBalance);
     const transactionsObject = {
@@ -140,7 +150,31 @@ document.getElementById('add-money-btn').addEventListener('click', function (eve
     }
  })
 
+ //latest payment
 
+ document.getElementById('brand-logo').addEventListener('click', function (event) {
+    const latestPaymentContainer = document.getElementById('latest-payment-container');
+    latestPaymentContainer.innerHTML = '';
+    const reverseTransactionsHistory = transactionsHistory.reverse();
+    for(const payment of  reverseTransactionsHistory){
+       const div = document.createElement('div');
+       div.innerHTML = `
+         <div class=" mx-7 my-4 p-3 shadow-[10px_5px_20px_rgba(0,0,0,0.3)] flex items-center justify-between rounded-2xl">
+                <div class="flex items-center pl-2">
+                    <div class="m-1 p-5 bg-[#F4F5F7] rounded-full">
+                        <img src="./assets/wallet1.png" alt="">
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg">${payment.name}</h3>
+                        <p class="text-[#080808]/70">${payment.date}</p>
+                    </div>
+                </div>
+                <div><i class="fa-solid fa-ellipsis-vertical pr-2"></i></div>
+            </div>
+       `;
+       latestPaymentContainer.appendChild(div);
+    }
+ })
 //all toggle here
 // add money toggle
 
@@ -183,3 +217,10 @@ document.getElementById('add-money-btn').addEventListener('click', function (eve
    toggleForm('transactions-section');
    toggleBlock('transactions-block');
 })
+
+//latest payment toggle
+ document.getElementById('brand-logo').addEventListener('click', function () {
+   toggleForm('latest-payment-section');
+   
+})
+

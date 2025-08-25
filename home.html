@@ -22,7 +22,7 @@
     <header class="bg-white rounded-b-5xl">
         <nav class="flex justify-between items-center">
             <div class="flex items-center p-6">
-                <img src="./assets/Group.png" alt="brand-logo  " width="50px" height="48px">
+                <img id="brand-logo" src="./assets/Group.png" alt="brand-logo  " width="50px" height="48px">
                 <div>
                     <h3 class="font-bold text-lg text-[#080808]/90">$<span id="available-balance">45000</span></h3>
                     <h4 class=" text-[#080808]/50">Available Balance</h4>
@@ -75,7 +75,18 @@
 
 
     <main>
-        <section class="section mt-6 block" id="add-money-section">
+        <!-- latest payment -->
+         <section class="section mt-6 block" id="latest-payment-section">
+            <div class="flex items-center justify-between">
+                <h3 class="font-bold text-lg mx-6 my-2">Latest Payment</h3>
+            <h4 class="text-[#080808]/70 mx-6 my-2">View All</h4>
+            </div>
+            <div   id="latest-payment-container"  >
+              
+            </div>
+        </section>
+
+        <section class="section mt-6 hidden" id="add-money-section">
             <h3 class="font-bold mx-6 my-2">Add Money</h3>
             <form action="" class="bg-white m-6 mt-1 p-1 rounded-3xl">
                 <div class="mt-4 mx-4">
